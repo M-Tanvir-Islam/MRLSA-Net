@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the MRLSA-Net paper."
+title: "MRLSA-Net"
+type: software
+authors:
+  - family-names: Islam
+    given-names: MD Tanvir
+    orcid: "https://orcid.org/0009-0007-7590-3684"
+repository-code: "https://github.com/M-Tanvir-Islam/MRLSA-Net"
+keywords:
+  - skin lesion segmentation
+  - medical image analysis
+  - attention
+  - pytorch
+preferred-citation:
+  type: article
+  title: "MRLSA-Net: An attention-enhanced framework for robust skin lesion segmentation"
+  authors:
+    - family-names: Islam
+      given-names: M. T.
+    - family-names: Yin
+      given-names: Yunfei
+    - family-names: Timbi
+      given-names: Z.
+    - family-names: Islam
+      given-names: M. M.
+    - family-names: Yuan
+      given-names: Z.
+    - family-names: Pasha
+      given-names: S. M. M.
+  journal: "Biomedical Signal Processing and Control"
+  volume: 120
+  start: 110016
+  year: 2026
+  doi: "10.1016/j.bspc.2026.110016"
